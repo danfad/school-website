@@ -1,0 +1,211 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f0f0f;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 48px 0 48px;
+  background-color: #020a7e;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 48px;
+  height: 60px;
+}
+
+.logo span {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: bold;
+  line-height: 1.1;
+  letter-spacing: 1px;
+}
+
+.logo small {
+  font-size: 0.8rem;
+  font-weight: normal;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: border 0.2s;
+}
+
+nav a.active,
+nav a:hover {
+  border-bottom: 2px solid #fff;
+}
+
+.enquire-btn {
+  background: #fff;
+  color: #333;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: background 0.2s;
+}
+
+.enquire-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Banner */
+.banner {
+  text-align: center;
+  padding: 60px 0;
+  background: #2c578b;
+}
+
+.banner h1 {
+  font-size: 3em;
+}
+
+.banner p {
+  margin-top: 10px;
+  color: #999;
+}
+
+/* Contact Section */
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 40px;
+  gap: 40px;
+  background: #1f497d;
+}
+
+.contact-form,
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  background: rgb(61, 3, 3);
+  border: 1px solid #333;
+  color: white;
+}
+
+.contact-form button {
+  background: #00aced;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 40%;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info ul li {
+  margin-bottom: 10px;
+}
+
+/* Hire Section */
+.hire-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #2c578b;
+}
+
+.hire-section .btn {
+  background: white;
+  color: black;
+  padding: 12px 20px;
+  margin-top: 20px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  background: #012046;
+  padding: 40px 20px;
+  color: #ccc;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-logo,
+.footer-links,
+.footer-contact {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-logo img {
+  width: 70px;
+  height: 85px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  color: white;
+}
+
+footer p {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.85em;
+  color: #666;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>King's Court School</title>
+  <link rel="stylesheet" href="ty.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">King's Court</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to King's Court School</h1>
+    <p>Empowering future leaders through excellence in education.</p>
+    <a href="#programs" class="cta-button">Explore Programs</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>King's Court is a premier institution dedicated to nurturing academic brilliance, character development, and leadership skills in every student.</p>
+  </section>
+
+  <section id="programs" class="programs">
+    <h2>Academic Programs</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Early Years</h3>
+        <p>Play-based learning for ages 2–5.</p>
+      </div>
+      <div class="card">
+        <h3>Primary School</h3>
+        <p>Core subjects with creative enrichment.</p>
+      </div>
+      <div class="card">
+        <h3>Secondary School</h3>
+        <p>Rigorous academics and leadership training.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="news">
+    <h2>News & Events</h2>
+    <ul>
+      <li><strong>Sept 20:</strong> Back-to-school orientation for new students.</li>
+      <li><strong>Oct 5:</strong> World Teachers’ Day celebration.</li>
+      <li><strong>Nov 12:</strong> Science Fair & Exhibition.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@kingscourt.edu.ng</p>
+    <p>Phone: +234 800 123 4567</p>
+    <p>Location: Victoria Island, Lagos</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 King's Court School. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+    });
+  </script>
+</body>
+</html>
